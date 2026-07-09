@@ -1,0 +1,4 @@
+.commandcode/
+.vscode/
+%GIT_DIR%/
+node_modules/
